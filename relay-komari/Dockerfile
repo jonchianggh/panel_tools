@@ -3,7 +3,7 @@
 FROM ghcr.io/komari-monitor/komari-agent:latest AS komari
 
 FROM alpine:3.20 AS relay
-ARG RELAY_VERSION=v0.4.2
+ARG RELAY_VERSION=v0.4.3
 ARG TARGETARCH
 WORKDIR /tmp/relay
 RUN set -eux; \
